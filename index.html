@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Magicly Extension</title>
+    <style>
+        :root {
+            --bg-color: #121214;
+            --surface-color: #1c1c1e;
+            --text-primary: #ffffff;
+            --text-secondary: #a1a1aa;
+            --accent-color: #3b82f6;
+            --border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-secondary);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            background-color: var(--surface-color);
+            padding: 48px;
+            border-radius: 24px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            color: var(--text-primary);
+            font-size: 2.2rem;
+            font-weight: 600;
+            margin-top: 0;
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            color: var(--text-primary);
+            font-size: 1.4rem;
+            font-weight: 500;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+
+        p, li {
+            font-size: 1.05rem;
+            font-weight: 300;
+        }
+
+        ul {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        .last-updated {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            opacity: 0.7;
+            margin-bottom: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <div class="last-updated">Last updated: <span id="date">October 26, 2023</span></div>
+
+        <p>This Privacy Policy applies to the <strong>Magicly</strong> Chrome Extension ("we", "us", or "our"). We believe that your data belongs to you. We have designed Magicly from the ground up to protect your privacy.</p>
+
+        <h2>1. Information We Do Not Collect</h2>
+        <p>We are completely transparent about what we do not do:</p>
+        <ul>
+            <li>We <strong>do not</strong> collect, transmit, distribute, or sell your personal data.</li>
+            <li>We <strong>do not</strong> track your browsing history or web usage.</li>
+            <li>We <strong>do not</strong> use any third-party analytics tools (like Google Analytics) to track your behavior within the extension.</li>
+            <li>We <strong>do not</strong> display advertisements.</li>
+        </ul>
+
+        <h2>2. Data Storage and Sync</h2>
+        <p>Magicly runs entirely on your local machine. All of your user data—including your to-do list items, Pomodoro timer states, quick links, and aesthetic preferences—is saved directly in your browser using Google Chrome's built-in <code>chrome.storage.sync</code> API.</p>
+        <p>This means your data is synced across your devices <strong>only</strong> via your personal Google account. We do not have our own servers, and we have absolutely no access to this data.</p>
+
+        <h2>3. Third-Party Services</h2>
+        <p>To provide certain functionalities, Magicly interacts with public services in a standard, secure way:</p>
+        <ul>
+            <li><strong>Search Bar:</strong> When you use the search widget, your query is securely redirected to the search engine you selected in the settings (e.g., Google, DuckDuckGo, Bing, Brave, or Perplexity). We do not intercept or log your search queries.</li>
+            <li><strong>Favicons:</strong> To display icons for your Quick Links, we use Google's public Favicon service (<code>google.com/s2/favicons</code>).</li>
+        </ul>
+
+        <h2>4. Data Deletion</h2>
+        <p>Because your data is stored locally in your browser, you have full control over it. You can delete all data associated with Magicly at any time by:</p>
+        <ul>
+            <li>Uninstalling the extension from your browser.</li>
+            <li>Clearing your browser's extension data/cache.</li>
+        </ul>
+
+        <h2>5. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. If we introduce features in the future that require cloud synchronization (e.g., Magicly Pro Accounts), we will explicitly ask for your consent and update this policy accordingly. We advise you to review this page periodically for any changes.</p>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy, please feel free to contact us at:</p>
+        <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+        <p>Website: <a href="https://yourwebsite.com" target="_blank">yourwebsite.com</a></p>
+
+    </div>
+
+    <script>
+        // Optional: Auto-update the date to current date when you publish, 
+        // or just hardcode the text above and delete this script.
+        const dateSpan = document.getElementById('date');
+        const today = new Date();
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        dateSpan.textContent = today.toLocaleDateString('en-US', options);
+    </script>
+</body>
+</html>
